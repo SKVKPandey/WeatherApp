@@ -1,7 +1,10 @@
+// Your own key from rapidapi.com (API Ninjas weather). Never commit a real key.
+const RAPIDAPI_KEY = 'YOUR_RAPIDAPI_KEY';
+
 const options = {
 	method: 'GET',
 	headers: {
-		'X-RapidAPI-Key': '4d12333559msh2a0e596fad3ecb9p15708ejsn7a79db35a8aa',
+		'X-RapidAPI-Key': RAPIDAPI_KEY,
 		'X-RapidAPI-Host': 'weather-by-api-ninjas.p.rapidapi.com'
 	}
 };
